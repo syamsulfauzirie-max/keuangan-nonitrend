@@ -170,4 +170,4 @@ $('logoutBtn').onclick=async()=>{await db.auth.signOut();location.reload()};
 db.auth.getSession().then(async({data})=>{if(data.session){try{await enter(data.session)}catch(e){$('loginMsg').textContent='Gagal memuat data: '+e.message}}});
 </script>
 <datalist id="productOptions"><option value="NONITREND"><option value="NONITREND + ZIANG ZE TEA"><option value="Ziang Zie Tea"><option value="Extract Grape"></datalist>
-</body></html>
+</body></html> 
